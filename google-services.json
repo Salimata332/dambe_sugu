@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "627468924928",
+    "project_id": "dambe-sugu",
+    "storage_bucket": "dambe-sugu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627468924928:android:011ef802ad5e6d811a80e5",
+        "android_client_info": {
+          "package_name": "com.dambe.sugu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIcoL4nGi4iAWyFK8it_lPhI83HpQ_gI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,31 @@
+name: dambe_sugu
+description: Dambe Sugu - marketplace malienne de vêtements traditionnels et modernes
+publish_to: 'none'
+version: 0.0.1
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  go_router: ^7.0.1
+  provider: ^6.0.5
+  firebase_core: ^2.11.0
+  firebase_auth: ^4.6.0
+  cloud_firestore: ^4.9.0
+  firebase_storage: ^11.2.0
+  firebase_messaging: ^14.4.0
+  image_picker: ^0.8.7+5
+  http: ^0.13.6
+  shared_preferences: ^2.1.1
+  google_fonts: ^4.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
